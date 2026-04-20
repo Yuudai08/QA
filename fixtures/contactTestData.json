@@ -1,0 +1,14 @@
+{
+    "contactEdit": {
+        "firstName": "Nabin Updated",
+        "lastName": "HEHE Updated",
+        "birthdate": "1990-06-30",
+        "email": "updated@gmail.com",
+        "phone": "9898989898",
+        "street1": "Add1 Updated",
+        "city": "City1 Updated",
+        "stateProvince": "State1 Updated",
+        "postalCode": "54321",
+        "country": "Nepal"
+    }
+}
